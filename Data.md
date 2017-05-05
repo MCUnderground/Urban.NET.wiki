@@ -1,4 +1,5 @@
-public class List
+  ```csharp
+  public class List
     {
         [JsonProperty("definition")]
         public string Definition { get; set; }
@@ -41,3 +42,4 @@ public class List
         [JsonProperty("sounds")]
         public string[] Sounds { get; set; }
     }
+```
